@@ -1,0 +1,56 @@
+<!DOCTYPE html><html><head><meta name="robots" content="noindex,follow">
+<title>Игра Гренни Оригинал - 8Games.net</title>
+<script src="js/v2.js"></script>
+<link rel="stylesheet" href="css/gameloader2020.css">
+<script src="js/gameloader2020.js"></script>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<script>
+
+		YaGames
+		.init()
+		.then(ysdk => {
+			console.log('Yandex SDK initialized');
+			window.ysdk = ysdk;
+			initPlayer();
+		});
+		
+		var player;
+
+		function initPlayer() {
+			return ysdk.getPlayer({ scopes: false }).then(_player => {
+					player = _player;
+
+					return player;
+				});
+		}
+
+	</script>
+
+</head>
+<body>
+<script type="text/javascript">
+	var options = {
+		author: "Vseigru",
+		logo: "logo.jpg",
+		gameName: "Игра Гренни Оригинал",
+		gameNameEu: "Granny Original",
+		gameUrl: "44352",
+		moreLink: ("https://8games.net"),
+		allowFullscreen: true,
+		locale: "ru_RU",
+		loader: "unity2020",
+		loaderOptions: {
+			unityLoaderUrl: "Build/Granny.loader.js",
+			unityConfigOptions: {
+				dataUrl: "Build/Granny.data",
+				frameworkUrl: "Build/Granny.framework.js",
+			    codeUrl: "Build/Granny.wasm",
+				streamingAssetsUrl: "StreamingAssets"
+			}
+		},
+    };
+	GameInit.load(options);	  
+</script>
+
+</body></html>
